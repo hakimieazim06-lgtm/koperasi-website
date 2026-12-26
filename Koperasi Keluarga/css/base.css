@@ -1,0 +1,344 @@
+/* ==========================================================================
+   KYG Base Styles, Reset & Reusable Primitives
+   ========================================================================== */
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: calc(var(--nav-height) + 12px);
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-base);
+  line-height: 1.66;
+  color: var(--color-ink);
+  background-color: var(--color-canvas);
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body.menu-open {
+  overflow: hidden;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+img {
+  height: auto;
+}
+
+h1, h2, h3, h4, p, ul, ol, figure, blockquote {
+  margin: 0;
+}
+
+ul, ol {
+  padding: 0;
+  list-style: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+}
+
+/* Visible accessible focus ring */
+:focus-visible {
+  outline: 2.5px solid var(--color-gold-bright);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+/* Skip link */
+.skip-link {
+  position: fixed;
+  top: -120px;
+  left: 1rem;
+  z-index: 300;
+  padding: 0.8rem 1.3rem;
+  background: var(--color-emerald);
+  color: var(--color-white);
+  font-weight: 700;
+  font-size: var(--text-sm);
+  border-radius: var(--radius-pill);
+  box-shadow: var(--shadow-md);
+  transition: top var(--duration-fast) var(--ease-out);
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Wide Fluid Container */
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--container-px);
+}
+
+/* Full-Bleed Section Bands */
+.section {
+  position: relative;
+  padding-block: var(--section-py);
+}
+
+.section--canvas {
+  background-color: var(--color-canvas);
+}
+
+.section--cream {
+  background-color: var(--color-cream);
+}
+
+.section--mint {
+  background-color: var(--color-mint-wash);
+}
+
+.section--emerald {
+  background: linear-gradient(155deg, #0b4333 0%, #0d5240 52%, #083428 100%);
+  color: var(--color-white);
+}
+
+/* Curved Organic Section Dividers */
+.wave-divider {
+  display: block;
+  width: 100%;
+  height: clamp(32px, 4.5vw, 68px);
+  margin-top: -1px;
+  margin-bottom: -1px;
+  line-height: 0;
+  overflow: hidden;
+}
+
+.wave-divider svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Expressive Pill Eyebrow Badges */
+.pill-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.42rem 0.95rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: var(--space-2);
+}
+
+.pill-badge::before {
+  content: "";
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background-color: currentColor;
+  flex-shrink: 0;
+}
+
+.pill-badge--emerald {
+  background-color: var(--color-emerald-soft);
+  color: var(--color-emerald);
+}
+
+.pill-badge--gold {
+  background-color: var(--color-gold-soft);
+  color: var(--color-gold-text);
+}
+
+.pill-badge--teal {
+  background-color: var(--color-teal-soft);
+  color: var(--color-teal);
+}
+
+.pill-badge--dark {
+  background-color: rgba(230, 170, 62, 0.16);
+  color: var(--color-gold-bright);
+  border: 1px solid rgba(230, 170, 62, 0.34);
+}
+
+/* Headings */
+.section-title {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--color-emerald);
+}
+
+.section-title--light {
+  color: var(--color-white);
+}
+
+.section-lead {
+  margin-top: var(--space-2);
+  font-size: var(--text-lg);
+  line-height: 1.6;
+  color: var(--color-muted);
+  max-width: 62ch;
+}
+
+.section-lead--light {
+  color: rgba(255, 253, 248, 0.84);
+}
+
+.text-accent {
+  color: var(--color-gold-text);
+}
+
+.text-accent-bright {
+  color: var(--color-gold-bright);
+}
+
+/* Pill Buttons (Friendly, Confident, Accessible >= 48px) */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 50px;
+  padding: 0.82rem 1.85rem;
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  border-radius: var(--radius-pill);
+  transition:
+    transform var(--duration-fast) var(--ease-spring),
+    background-color var(--duration-fast) var(--ease-out),
+    border-color var(--duration-fast) var(--ease-out),
+    box-shadow var(--duration-fast) var(--ease-out),
+    color var(--duration-fast) var(--ease-out);
+}
+
+.btn--primary {
+  background-color: var(--color-emerald);
+  color: var(--color-white);
+  border: 2px solid var(--color-emerald);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn--primary:hover {
+  background-color: var(--color-emerald-mid);
+  border-color: var(--color-emerald-mid);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn--gold {
+  background-color: var(--color-gold-bright);
+  color: var(--color-emerald-deep);
+  border: 2px solid var(--color-gold-bright);
+  box-shadow: var(--shadow-gold);
+}
+
+.btn--gold:hover {
+  background-color: #f0b84f;
+  border-color: #f0b84f;
+  transform: translateY(-2px);
+}
+
+.btn--secondary {
+  background-color: var(--color-white);
+  color: var(--color-emerald);
+  border: 2px solid var(--color-border-emerald);
+}
+
+.btn--secondary:hover {
+  border-color: var(--color-emerald);
+  background-color: var(--color-emerald-soft);
+  transform: translateY(-2px);
+}
+
+.btn svg {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+  transition: transform var(--duration-fast) var(--ease-out);
+}
+
+.btn:hover svg {
+  transform: translateX(3px);
+}
+
+/* Blend utility for white-backed Primary Logo.jpeg on light canvases */
+.logo-multiply {
+  mix-blend-mode: multiply;
+}
+
+/* Scroll Reveal */
+.reveal {
+  opacity: 0;
+  transform: translateY(22px);
+  transition:
+    opacity var(--duration-slow) var(--ease-out),
+    transform var(--duration-slow) var(--ease-out);
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.reveal-delay-1 { transition-delay: 80ms; }
+.reveal-delay-2 { transition-delay: 160ms; }
+.reveal-delay-3 { transition-delay: 240ms; }
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

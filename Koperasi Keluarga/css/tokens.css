@@ -1,0 +1,89 @@
+/* ==========================================================================
+   KYG Redesigned Design Tokens
+   Vibrant, warm, welcoming & credible family cooperative design system.
+   Anchored in KYG's Deep Green & Gold with cohesive complementary accents.
+   ========================================================================== */
+
+:root {
+  /* Core Brand — Richer, Livelier Emerald & Gold (from Primary Logo.jpeg) */
+  --color-emerald: #0b4333;          /* Primary deep green — headings, dark bands, buttons */
+  --color-emerald-deep: #062b20;     /* Deepest footer / gradient anchor */
+  --color-emerald-mid: #14634c;      /* Vibrant mid-green for hovers & lively gradients */
+  --color-emerald-soft: #e6f2ec;     /* Fresh soft mint-green wash & icon chips */
+
+  /* Warm Gold / Amber */
+  --color-gold: #c68b2c;             /* Primary burnished gold */
+  --color-gold-bright: #e6aa3e;      /* Sunlit amber for expressive dark-bg accents & highlights */
+  --color-gold-text: #8e5a12;        /* Accessible deep bronze for small text on light bg (>= 5.4:1) */
+  --color-gold-soft: #fdf2da;        /* Warm sunlit gold tint */
+
+  /* Complementary Accents (Used thoughtfully for variety & warmth) */
+  --color-teal: #0d6a6e;             /* Derived from left logo figure */
+  --color-teal-soft: #e2f1f1;        /* Soft sea-teal chip / card accent */
+  --color-terracotta: #b85d3c;       /* Warm Malaysian hospitality accent */
+  --color-terracotta-soft: #faeae4;  /* Soft peach-clay chip tint */
+  --color-olive: #4c6d32;            /* Fresh botanical growth accent */
+  --color-olive-soft: #eaf2e2;       /* Soft leaf-green tint */
+
+  /* Warm Neutral Backgrounds */
+  --color-white: #ffffff;
+  --color-canvas: #fffdf8;           /* Warm crisp main background */
+  --color-cream: #f6f0e3;            /* Rich sunlit cream section band */
+  --color-mint-wash: #eff6f2;        /* Soft lively green-tinted section band */
+
+  /* Typography & Borders */
+  --color-ink: #162a24;              /* Deep pine body ink (high contrast, warm) */
+  --color-muted: #465b54;            /* Readable secondary copy */
+  --color-border: #e3daca;           /* Warm sand border */
+  --color-border-emerald: #c6dbd1;   /* Subtle green-tinted border */
+  --color-border-dark: rgba(255, 253, 248, 0.14);
+
+  /* Typography — Modern, Expressive Pairing */
+  --font-display: "Outfit", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Fluid Type Scale */
+  --text-xs: 0.78rem;
+  --text-sm: 0.9rem;
+  --text-base: clamp(1rem, 0.97rem + 0.18vw, 1.075rem);
+  --text-lg: clamp(1.125rem, 1.05rem + 0.32vw, 1.3rem);
+  --text-h3: clamp(1.25rem, 1.15rem + 0.4vw, 1.52rem);
+  --text-h2: clamp(2rem, 1.55rem + 1.85vw, 3.15rem);
+  --text-h1: clamp(2.65rem, 1.9rem + 3.4vw, 4.65rem);
+  --text-quote: clamp(1.6rem, 1.2rem + 1.75vw, 2.55rem);
+
+  /* Spacing Scale (8px base) */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2rem;
+  --space-5: 3rem;
+  --space-6: 4rem;
+  --space-7: 5.5rem;
+  --section-py: clamp(4.25rem, 3rem + 4.5vw, 6.75rem);
+
+  /* Wider Layout Proportions */
+  --container-max: 1400px;
+  --container-px: clamp(1.25rem, 3.8vw, 3.5rem);
+  --nav-height: 80px;
+
+  /* Friendly, Polished Radii */
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-xl: 34px;
+  --radius-pill: 999px;
+
+  /* Layered Soft Shadows */
+  --shadow-sm: 0 8px 24px -12px rgba(11, 67, 51, 0.12);
+  --shadow-md: 0 18px 42px -20px rgba(11, 67, 51, 0.18);
+  --shadow-lg: 0 28px 64px -26px rgba(11, 67, 51, 0.24);
+  --shadow-gold: 0 16px 36px -18px rgba(198, 139, 44, 0.42);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: cubic-bezier(0.34, 1.35, 0.64, 1);
+  --duration-fast: 220ms;
+  --duration-base: 360ms;
+  --duration-slow: 680ms;
+}

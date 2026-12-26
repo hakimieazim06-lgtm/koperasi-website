@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Koperasi Keluarga Generasi Kak Yah Berhad (KYG) — Bersama Membina Legasi</title>
+  <meta name="description" content="Koperasi Keluarga Generasi Kak Yah Berhad (KYG) — koperasi keluarga berdaftar di bawah Suruhanjaya Koperasi Malaysia (SKM). Bersama Membina Legasi.">
+  <meta name="theme-color" content="#0B4333">
+
+  <!-- Google Fonts: Outfit (Modern Expressive Display) + DM Sans (Crisp Body/UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=Outfit:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="skipLink">Langkau ke kandungan utama</a>
+
+  <!-- =====================================================================
+       Sticky Header
+       ===================================================================== -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand-link" aria-label="KYG — Laman Utama" data-i18n-aria="nav.brandAria">
+        <span class="brand-logo-wrap">
+          <img
+            src="Primary Logo.jpeg"
+            alt="Logo Rasmi Koperasi Keluarga Generasi Kak Yah Berhad (KYG)"
+            data-i18n-alt="logoAlt"
+            class="brand-logo logo-multiply"
+            width="42"
+            height="42"
+          >
+        </span>
+        <span class="brand-text">
+          <span class="brand-acronym">KYG</span>
+          <span class="brand-sub" data-i18n="nav.brandSub">Generasi Kak Yah</span>
+        </span>
+      </a>
+
+      <!-- Pill-grouped Desktop Navigation -->
+      <nav class="nav-desktop" aria-label="Navigasi utama" data-i18n-aria="nav.ariaLabel">
+        <a href="#tentang-kami" class="nav-link" data-i18n="nav.about">Tentang Kami</a>
+        <a href="#visi-misi" class="nav-link" data-i18n="nav.visionMission">Visi &amp; Misi</a>
+        <a href="#falsafah-logo" class="nav-link" data-i18n="nav.logo">Falsafah Logo</a>
+        <a href="#teras-strategik" class="nav-link" data-i18n="nav.pillars">Teras Strategik</a>
+        <a href="#hubungi-kami" class="nav-link" data-i18n="nav.contact">Hubungi Kami</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="lang-switch" role="group" aria-label="Pilihan bahasa" data-i18n-aria="lang.ariaLabel">
+          <button type="button" class="lang-btn is-active" data-lang="ms" aria-pressed="true">BM</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-expanded="false"
+          aria-controls="nav-mobile"
+          aria-label="Buka menu navigasi"
+          data-i18n-aria="nav.menuOpen"
+        >
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+          <span class="menu-toggle__bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <nav class="nav-mobile" id="nav-mobile" aria-label="Navigasi mudah alih" data-i18n-aria="nav.mobileAria" aria-hidden="true">
+    <div class="nav-mobile__list">
+      <a href="#tentang-kami" class="nav-mobile__link" data-i18n="nav.about">Tentang Kami</a>
+      <a href="#visi-misi" class="nav-mobile__link" data-i18n="nav.visionMission">Visi &amp; Misi</a>
+      <a href="#falsafah-logo" class="nav-mobile__link" data-i18n="nav.logo">Falsafah Logo</a>
+      <a href="#teras-strategik" class="nav-mobile__link" data-i18n="nav.pillars">Teras Strategik</a>
+      <a href="#hala-tuju" class="nav-mobile__link" data-i18n="nav.direction">Hala Tuju</a>
+      <a href="#hubungi-kami" class="nav-mobile__link" data-i18n="nav.contact">Hubungi Kami</a>
+    </div>
+    <p class="nav-mobile__foot" data-i18n="hero.name">Koperasi Keluarga Generasi Kak Yah Berhad</p>
+  </nav>
+
+  <main id="main-content">
+    <!-- ===================================================================
+         1. Hero Section — Wide, Warm, Layered & Expressive
+         =================================================================== -->
+    <section class="hero" id="hero">
+      <div class="hero__dots" aria-hidden="true"></div>
+      <div class="hero__orb" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content reveal is-visible">
+            <p class="pill-badge pill-badge--gold" data-i18n="hero.eyebrow">Berdaftar di bawah Suruhanjaya Koperasi Malaysia</p>
+            <h1 class="hero__title">
+              <span data-i18n="hero.taglinePrefix">Bersama Membina</span>
+              <span class="hero__title-accent" data-i18n="hero.taglineAccent">Legasi</span>
+            </h1>
+            <p class="hero__name" data-i18n="hero.name">Koperasi Keluarga Generasi Kak Yah Berhad</p>
+            <p class="hero__desc" data-i18n="hero.desc">
+              Menyatukan kekuatan keluarga merentas generasi bagi membina kemakmuran ekonomi, memperkukuh kesejahteraan bersama dan mewariskan legasi yang berkekalan.
+            </p>
+            <div class="hero__actions">
+              <a href="#tentang-kami" class="btn btn--primary">
+                <span data-i18n="hero.ctaPrimary">Kenali KYG</span>
+                <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 10h12M11 5l5 5-5 5"/>
+                </svg>
+              </a>
+              <a href="#falsafah-logo" class="btn btn--secondary" data-i18n="hero.ctaSecondary">Falsafah Logo</a>
+            </div>
+
+            <div class="hero__tags" aria-hidden="true">
+              <span class="hero__tag">
+                <span class="hero__tag-dot hero__tag-dot--green"></span>
+                <span data-i18n="hero.tag1">Perpaduan Keluarga</span>
+              </span>
+              <span class="hero__tag">
+                <span class="hero__tag-dot hero__tag-dot--gold"></span>
+                <span data-i18n="hero.tag2">Kemakmuran Ekonomi</span>
+              </span>
+              <span class="hero__tag">
+                <span class="hero__tag-dot hero__tag-dot--teal"></span>
+                <span data-i18n="hero.tag3">Kesinambungan Generasi</span>
+              </span>
+            </div>
+          </div>
+
+          <div class="hero__visual reveal is-visible">
+            <div class="hero__card-stack">
+              <div class="hero__accent-ring" aria-hidden="true"></div>
+              <div class="hero__backdrop-shape" aria-hidden="true"></div>
+
+              <!-- Subtle floating pill badges -->
+              <div class="hero__float-badge hero__float-badge--top" aria-hidden="true">
+                <span class="hero__float-icon hero__float-icon--gold">
+                  <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M10 2l2.4 4.9 5.4.8-3.9 3.8.9 5.4L10 14.3 5.2 16.9l.9-5.4-3.9-3.8 5.4-.8L10 2z"/>
+                  </svg>
+                </span>
+                <span data-i18n="hero.floatTop">Berdaftar SKM</span>
+              </div>
+
+              <div class="hero__logo-card">
+                <img
+                  src="Primary Logo.jpeg"
+                  alt="Logo Rasmi Koperasi Keluarga Generasi Kak Yah Berhad (KYG)"
+                  data-i18n-alt="logoAlt"
+                  class="hero__logo logo-multiply"
+                  width="1600"
+                  height="1600"
+                >
+                <p class="hero__card-caption" data-i18n="hero.caption">Koperasi Keluarga · Generasi &amp; Legasi</p>
+              </div>
+
+              <div class="hero__float-badge hero__float-badge--bottom" aria-hidden="true">
+                <span class="hero__float-icon hero__float-icon--emerald">
+                  <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="10" cy="6" r="2.5"/>
+                    <path d="M4 16c0-2.8 2.7-5 6-5s6 2.2 6 5"/>
+                  </svg>
+                </span>
+                <span data-i18n="hero.floatBottom">5 Teras Strategik</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organic Wave Divider: Hero → About -->
+    <div class="wave-divider" style="background-color: #f5efe1;" aria-hidden="true">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+        <path d="M0,38 C320,82 720,-8 1440,36 L1440,70 L0,70 Z" fill="#fffdf8"/>
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         2. Tentang Kami / About Us — Asymmetric Poster + Editorial Narrative
+         =================================================================== -->
+    <section class="section section--canvas" id="tentang-kami" aria-labelledby="about-title">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-poster reveal">
+            <svg class="about-poster__hex" viewBox="0 0 48 48" fill="none" aria-hidden="true">
+              <path
+                d="M24 4 L41 14 L41 29 M38 36 L24 44 L7 34 L7 14 Z"
+                stroke="currentColor"
+                stroke-width="2.4"
+                stroke-linecap="round"
+              />
+              <circle cx="24" cy="24" r="5" fill="currentColor" opacity="0.85"/>
+            </svg>
+            <blockquote class="about-poster__quote" data-i18n="about.highlight">
+              Kita bukan sekadar mengumpulkan apa yang dimiliki oleh setiap ahli. Kita menyatukan apa yang mampu dilakukan oleh seluruh keluarga.
+            </blockquote>
+            <div class="about-poster__chips" aria-hidden="true">
+              <span class="about-poster__chip" data-i18n="about.chip1">Ilmu</span>
+              <span class="about-poster__chip" data-i18n="about.chip2">Kemahiran</span>
+              <span class="about-poster__chip" data-i18n="about.chip3">Pengalaman</span>
+              <span class="about-poster__chip" data-i18n="about.chip4">Modal</span>
+              <span class="about-poster__chip" data-i18n="about.chip5">Aset</span>
+            </div>
+          </div>
+
+          <div class="about-body reveal reveal-delay-1">
+            <p class="pill-badge pill-badge--emerald" data-i18n="about.eyebrow">Tentang Kami</p>
+            <h2 class="section-title" id="about-title" data-i18n="about.title">Menyatukan Potensi Keluarga</h2>
+            <p class="about-body__lead" data-i18n="about.paragraph1">
+              KYG ditubuhkan atas kepercayaan bahawa setiap ahli keluarga mempunyai kekuatan dan potensi tersendiri. Apabila ilmu, kemahiran, pengalaman, modal dan aset yang dimiliki oleh setiap individu digembleng dan disatukan melalui semangat kerjasama, ia mampu membentuk kekuatan kolektif yang lebih besar untuk membina kemakmuran ekonomi, memperkukuh kesejahteraan keluarga dan mewujudkan legasi yang berkekalan untuk generasi akan datang.
+            </p>
+            <p class="about-body__second" data-i18n="about.paragraph2">
+              KYG dibina bukan sekadar sebagai koperasi yang menguruskan perniagaan dan aset keluarga, tetapi sebagai sebuah institusi pembangunan generasi dan pembinaan legasi keluarga.
+            </p>
+
+            <div class="about-meta">
+              <div class="about-meta__card">
+                <div class="about-meta__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l7 4v5c0 4.5-3 8.2-7 9-4-.8-7-4.5-7-9V7l7-4z"/>
+                    <path d="M9 12l2 2 4-4"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="about-meta__label" data-i18n="about.metaStatusLabel">Status Pendaftaran</span>
+                  <span class="about-meta__value" data-i18n="about.metaStatusValue">Diluluskan dan berdaftar secara rasmi di bawah Suruhanjaya Koperasi Malaysia (SKM)</span>
+                </div>
+              </div>
+              <div class="about-meta__card about-meta__card--warm">
+                <div class="about-meta__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M3 21h18M5 21V7l7-4 7 4v14"/>
+                    <path d="M9 21v-6h6v6"/>
+                  </svg>
+                </div>
+                <div>
+                  <span class="about-meta__label" data-i18n="about.metaIdentityLabel">Identiti Rasmi</span>
+                  <span class="about-meta__value" data-i18n="about.metaIdentityValue">Koperasi Keluarga Generasi Kak Yah Berhad (KYG)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organic Wave Divider: About → Vision & Mission -->
+    <div class="wave-divider" style="background-color: #fffdf8;" aria-hidden="true">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+        <path d="M0,26 C440,76 960,-10 1440,42 L1440,70 L0,70 Z" fill="#eff6f2"/>
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         3. Visi & Misi — Featured Vision Banner + Colourful 5-Tile Bento
+         =================================================================== -->
+    <section class="section section--mint" id="visi-misi" aria-labelledby="vm-title">
+      <div class="container">
+        <div class="vm-header reveal">
+          <p class="pill-badge pill-badge--teal" data-i18n="vm.eyebrow">Visi &amp; Misi</p>
+          <h2 class="section-title" id="vm-title" data-i18n="vm.title">Arah Tuju &amp; Iltizam Kami</h2>
+        </div>
+
+        <div class="vision-banner reveal">
+          <svg class="vision-banner__watermark" viewBox="0 0 240 240" fill="none" aria-hidden="true">
+            <path d="M120 14 L212 67 L212 152 M198 190 L120 226 L28 173 L28 67 Z" stroke="currentColor" stroke-width="4"/>
+          </svg>
+          <div class="vision-banner__inner">
+            <p class="pill-badge pill-badge--dark" data-i18n="vm.visionLabel">Visi</p>
+            <p class="vision-banner__text" data-i18n="vm.visionText">
+              Menjadi koperasi keluarga yang kukuh, progresif dan berdaya saing dalam membina kemakmuran ekonomi serta melahirkan generasi keluarga yang berjaya dan berdikari.
+            </p>
+          </div>
+        </div>
+
+        <div class="mission-block__head reveal">
+          <h3 class="mission-block__title" data-i18n="vm.missionLabel">Misi</h3>
+        </div>
+
+        <ol class="mission-bento">
+          <li class="mission-card mission-card--1 reveal">
+            <div class="mission-card__top">
+              <span class="mission-card__num">01</span>
+              <span class="mission-card__bar" aria-hidden="true"></span>
+            </div>
+            <p class="mission-card__text" data-i18n="vm.missions.0">Memperkukuh perpaduan dan kesejahteraan keluarga.</p>
+          </li>
+          <li class="mission-card mission-card--2 reveal reveal-delay-1">
+            <div class="mission-card__top">
+              <span class="mission-card__num">02</span>
+              <span class="mission-card__bar" aria-hidden="true"></span>
+            </div>
+            <p class="mission-card__text" data-i18n="vm.missions.1">Membangunkan peluang ekonomi dan perniagaan bersama.</p>
+          </li>
+          <li class="mission-card mission-card--3 reveal reveal-delay-2">
+            <div class="mission-card__top">
+              <span class="mission-card__num">03</span>
+              <span class="mission-card__bar" aria-hidden="true"></span>
+            </div>
+            <p class="mission-card__text" data-i18n="vm.missions.2">Membina kekayaan dan aset keluarga secara mampan.</p>
+          </li>
+          <li class="mission-card mission-card--4 reveal">
+            <div class="mission-card__top">
+              <span class="mission-card__num">04</span>
+              <span class="mission-card__bar" aria-hidden="true"></span>
+            </div>
+            <p class="mission-card__text" data-i18n="vm.missions.3">Memperkasa ilmu, kepimpinan dan keusahawanan generasi.</p>
+          </li>
+          <li class="mission-card mission-card--5 reveal reveal-delay-1">
+            <div class="mission-card__top">
+              <span class="mission-card__num">05</span>
+              <span class="mission-card__bar" aria-hidden="true"></span>
+            </div>
+            <p class="mission-card__text" data-i18n="vm.missions.4">Membawa limpahan ekonomi kepada masyarakat setempat.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Organic Wave Divider: Vision & Mission → Logo Philosophy -->
+    <div class="wave-divider" style="background-color: #eff6f2;" aria-hidden="true">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+        <path d="M0,44 C360,-6 920,82 1440,24 L1440,70 L0,70 Z" fill="#f6f0e3"/>
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         4. Falsafah Logo — 4 Distinct Visual Concepts
+            (Logo sits ABOVE explanations on mobile; sticky on desktop)
+         =================================================================== -->
+    <section class="section section--cream" id="falsafah-logo" aria-labelledby="logo-phil-title">
+      <div class="container">
+        <div class="logo-phil__header reveal">
+          <p class="pill-badge pill-badge--gold" data-i18n="logoPhil.eyebrow">Falsafah Logo</p>
+          <h2 class="section-title" id="logo-phil-title" data-i18n="logoPhil.title">Makna Di Sebalik Identiti KYG</h2>
+          <p class="section-lead" data-i18n="logoPhil.lead">
+            Setiap garis, bentuk dan warna pada lambang KYG membawa nilai yang mendasari kewujudan serta kesinambungan koperasi keluarga ini.
+          </p>
+        </div>
+
+        <div class="logo-phil__grid">
+          <figure class="logo-phil__emblem reveal">
+            <img
+              src="Primary Logo.jpeg"
+              alt="Logo Rasmi Koperasi Keluarga Generasi Kak Yah Berhad (KYG)"
+              data-i18n-alt="logoAlt"
+              class="logo-phil__img logo-multiply"
+              width="1600"
+              height="1600"
+              loading="lazy"
+            >
+            <figcaption class="logo-phil__message" data-i18n="logoPhil.message">
+              “Kejayaan sesebuah keluarga bukan dibina oleh seorang individu, tetapi melalui kekuatan bersama.”
+            </figcaption>
+          </figure>
+
+          <div class="phil-concepts">
+            <!-- Concept 1: Three Generations -->
+            <article class="phil-card reveal">
+              <div class="phil-card__head">
+                <span class="phil-card__badge phil-card__badge--1">01</span>
+                <h3 class="phil-card__title" data-i18n="logoPhil.c1.title">Tiga Generasi</h3>
+              </div>
+              <div class="gen-list">
+                <div class="gen-item gen-item--past">
+                  <span class="gen-item__num">01</span>
+                  <p class="gen-item__title" data-i18n="logoPhil.c1.g1Title">Generasi terdahulu</p>
+                  <p class="gen-item__text" data-i18n="logoPhil.c1.g1Text">Membawa pengalaman, sejarah, nilai dan asas perjuangan.</p>
+                </div>
+                <div class="gen-item gen-item--present">
+                  <span class="gen-item__num">02</span>
+                  <p class="gen-item__title" data-i18n="logoPhil.c1.g2Title">Generasi sekarang</p>
+                  <p class="gen-item__text" data-i18n="logoPhil.c1.g2Text">Memikul tanggungjawab, menggerakkan usaha dan membina kekuatan ekonomi.</p>
+                </div>
+                <div class="gen-item gen-item--future">
+                  <span class="gen-item__num">03</span>
+                  <p class="gen-item__title" data-i18n="logoPhil.c1.g3Title">Generasi akan datang</p>
+                  <p class="gen-item__text" data-i18n="logoPhil.c1.g3Text">Mewarisi peluang, ilmu, nilai dan legasi yang dibina.</p>
+                </div>
+              </div>
+            </article>
+
+            <!-- Concept 2: Interconnected Figures -->
+            <article class="phil-card reveal">
+              <div class="phil-card__head">
+                <span class="phil-card__badge phil-card__badge--2">02</span>
+                <h3 class="phil-card__title" data-i18n="logoPhil.c2.title">Figura yang Saling Berhubung</h3>
+              </div>
+              <ul class="phil-points">
+                <li data-i18n="logoPhil.c2.p1">Melambangkan semangat saling membantu, kepercayaan serta tanggungjawab bersama dalam mencapai kejayaan.</li>
+                <li data-i18n="logoPhil.c2.p2">Garisan yang saling bersilang pada figura membawa maksud saling membantu, menyokong dan melengkapi.</li>
+                <li data-i18n="logoPhil.c2.p3">Kedudukan yang bersatu menggambarkan kekuatan yang lahir daripada kerjasama.</li>
+              </ul>
+            </article>
+
+            <!-- Concept 3: Open Hexagonal Frame -->
+            <article class="phil-card reveal">
+              <div class="phil-card__head">
+                <span class="phil-card__badge phil-card__badge--3">03</span>
+                <h3 class="phil-card__title" data-i18n="logoPhil.c3.title">Bingkai Heksagon Terbuka</h3>
+              </div>
+              <ul class="phil-points">
+                <li data-i18n="logoPhil.c3.p1">Melambangkan struktur, kestabilan dan perlindungan.</li>
+                <li data-i18n="logoPhil.c3.p2">Bentuk terbuka memberi gambaran bahawa koperasi sentiasa berkembang.</li>
+                <li data-i18n="logoPhil.c3.p3">Garisan hijau dan emas mewujudkan keseimbangan antara kekuatan dan kemakmuran.</li>
+              </ul>
+            </article>
+
+            <!-- Concept 4: Brand Colours -->
+            <article class="phil-card reveal">
+              <div class="phil-card__head">
+                <span class="phil-card__badge phil-card__badge--4">04</span>
+                <h3 class="phil-card__title" data-i18n="logoPhil.c4.title">Makna Warna Jenama</h3>
+              </div>
+              <div class="swatch-grid">
+                <div class="swatch-card">
+                  <span class="swatch-chip swatch-chip--forest" aria-hidden="true"></span>
+                  <div>
+                    <p class="swatch-name" data-i18n="logoPhil.c4.greenTitle">Hijau Tua</p>
+                    <p class="swatch-desc" data-i18n="logoPhil.c4.greenText">Kepercayaan, pertumbuhan, kestabilan dan kemakmuran.</p>
+                  </div>
+                </div>
+                <div class="swatch-card">
+                  <span class="swatch-chip swatch-chip--gold" aria-hidden="true"></span>
+                  <div>
+                    <p class="swatch-name" data-i18n="logoPhil.c4.goldTitle">Emas</p>
+                    <p class="swatch-desc" data-i18n="logoPhil.c4.goldText">Legasi, nilai, kejayaan dan kecemerlangan.</p>
+                  </div>
+                </div>
+                <div class="swatch-card">
+                  <span class="swatch-chip swatch-chip--cream" aria-hidden="true"></span>
+                  <div>
+                    <p class="swatch-name" data-i18n="logoPhil.c4.creamTitle">Krim</p>
+                    <p class="swatch-desc" data-i18n="logoPhil.c4.creamText">Kesederhanaan, keharmonian dan keikhlasan.</p>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organic Wave Divider: Logo Philosophy → Strategic Pillars -->
+    <div class="wave-divider" style="background-color: #f6f0e3;" aria-hidden="true">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+        <path d="M0,30 C480,80 960,0 1440,36 L1440,70 L0,70 Z" fill="#0b4333"/>
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         5. Teras Strategik KYG — Dynamic Deep Emerald Bento Grid
+         =================================================================== -->
+    <section class="section section--emerald pillars-section" id="teras-strategik" aria-labelledby="pillars-title">
+      <div class="pillars-glow" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="pillars-header reveal">
+          <p class="pill-badge pill-badge--dark" data-i18n="pillars.eyebrow">Teras Strategik</p>
+          <h2 class="section-title section-title--light" id="pillars-title" data-i18n="pillars.title">Lima Teras Strategik KYG</h2>
+          <p class="section-lead section-lead--light" data-i18n="pillars.lead">
+            Asas tindakan koperasi dalam memperkukuh keluarga, menjana ekonomi mampan dan membina legasi merentas generasi.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <!-- Pillar 1 -->
+          <article class="pillar-card reveal">
+            <div class="pillar-card__head">
+              <div class="pillar-card__icon-box pillar-card__icon-box--1" aria-hidden="true">
+                <svg class="pillar-card__icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="16" cy="9" r="3"/>
+                  <circle cx="8" cy="12" r="2.5"/>
+                  <circle cx="24" cy="12" r="2.5"/>
+                  <path d="M5 24c0-3.2 2.2-5.5 5-5.5 1.3 0 2.5.5 3.4 1.3"/>
+                  <path d="M27 24c0-3.2-2.2-5.5-5-5.5-1.3 0-2.5.5-3.4 1.3"/>
+                  <path d="M10.5 25c0-3.6 2.5-6.2 5.5-6.2s5.5 2.6 5.5 6.2"/>
+                </svg>
+              </div>
+              <span class="pillar-card__num" data-i18n="pillars.items.0.label">Teras 01</span>
+            </div>
+            <h3 class="pillar-card__title" data-i18n="pillars.items.0.title">Perpaduan &amp; Kesejahteraan Keluarga</h3>
+            <p class="pillar-card__desc" data-i18n="pillars.items.0.desc">
+              Memperkukuh hubungan kekeluargaan, kebajikan, semangat kerjasama dan tanggungjawab antara generasi.
+            </p>
+            <p class="pillar-card__focus">
+              <span class="pillar-card__focus-label" data-i18n="pillars.focusLabel">Fokus:</span>
+              <span data-i18n="pillars.items.0.focus">Kebajikan ahli, perpaduan keluarga, jaringan sokongan dan kesejahteraan.</span>
+            </p>
+          </article>
+
+          <!-- Pillar 2 -->
+          <article class="pillar-card reveal reveal-delay-1">
+            <div class="pillar-card__head">
+              <div class="pillar-card__icon-box pillar-card__icon-box--2" aria-hidden="true">
+                <svg class="pillar-card__icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M5 26h22"/>
+                  <path d="M8 26v-7"/>
+                  <path d="M14 26v-11"/>
+                  <path d="M20 26v-9"/>
+                  <path d="M26 26V10"/>
+                  <path d="M6 15l7-5 6 4 7-7"/>
+                  <path d="M22 7h4v4"/>
+                </svg>
+              </div>
+              <span class="pillar-card__num" data-i18n="pillars.items.1.label">Teras 02</span>
+            </div>
+            <h3 class="pillar-card__title" data-i18n="pillars.items.1.title">Pembangunan Ekonomi &amp; Keusahawanan</h3>
+            <p class="pillar-card__desc" data-i18n="pillars.items.1.desc">
+              Membangunkan pelbagai aktiviti perniagaan yang berdaya maju melalui penggemblengan modal, kepakaran dan peluang ekonomi ahli.
+            </p>
+            <p class="pillar-card__focus">
+              <span class="pillar-card__focus-label" data-i18n="pillars.focusLabel">Fokus:</span>
+              <span data-i18n="pillars.items.1.focus">Perniagaan, pertanian, penternakan, agropelancongan dan perusahaan keluarga.</span>
+            </p>
+          </article>
+
+          <!-- Pillar 3 -->
+          <article class="pillar-card reveal reveal-delay-2">
+            <div class="pillar-card__head">
+              <div class="pillar-card__icon-box pillar-card__icon-box--3" aria-hidden="true">
+                <svg class="pillar-card__icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M16 4l11 6.3v11.4L16 28 5 21.7V10.3L16 4z"/>
+                  <path d="M16 14v14"/>
+                  <path d="M5 10.3L16 16.5l11-6.2"/>
+                </svg>
+              </div>
+              <span class="pillar-card__num" data-i18n="pillars.items.2.label">Teras 03</span>
+            </div>
+            <h3 class="pillar-card__title" data-i18n="pillars.items.2.title">Pemilikan Aset &amp; Pembinaan Kekayaan</h3>
+            <p class="pillar-card__desc" data-i18n="pillars.items.2.desc">
+              Mengumpul, membangunkan dan mengurus aset serta pelaburan bagi menjamin pertumbuhan kekayaan koperasi secara mampan.
+            </p>
+            <p class="pillar-card__focus">
+              <span class="pillar-card__focus-label" data-i18n="pillars.focusLabel">Fokus:</span>
+              <span data-i18n="pillars.items.2.focus">Tanah, hartanah, aset produktif, tabungan dan pelaburan.</span>
+            </p>
+          </article>
+
+          <!-- Pillar 4 -->
+          <article class="pillar-card reveal">
+            <div class="pillar-card__head">
+              <div class="pillar-card__icon-box pillar-card__icon-box--4" aria-hidden="true">
+                <svg class="pillar-card__icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M4 12l12-6 12 6-12 6-12-6z"/>
+                  <path d="M8 14.5v6.5c0 1.8 3.6 3.5 8 3.5s8-1.7 8-3.5v-6.5"/>
+                  <path d="M28 12v7"/>
+                </svg>
+              </div>
+              <span class="pillar-card__num" data-i18n="pillars.items.3.label">Teras 04</span>
+            </div>
+            <h3 class="pillar-card__title" data-i18n="pillars.items.3.title">Pembangunan Ilmu &amp; Generasi Pelapis</h3>
+            <p class="pillar-card__desc" data-i18n="pillars.items.3.desc">
+              Melahirkan generasi yang berilmu, berkemahiran, berdaya saing dan mampu meneruskan kepimpinan serta legasi keluarga.
+            </p>
+            <p class="pillar-card__focus">
+              <span class="pillar-card__focus-label" data-i18n="pillars.focusLabel">Fokus:</span>
+              <span data-i18n="pillars.items.3.focus">Pendidikan, latihan, kepimpinan, teknologi dan keusahawanan generasi muda.</span>
+            </p>
+          </article>
+
+          <!-- Pillar 5 -->
+          <article class="pillar-card reveal reveal-delay-1">
+            <div class="pillar-card__head">
+              <div class="pillar-card__icon-box pillar-card__icon-box--5" aria-hidden="true">
+                <svg class="pillar-card__icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="16" cy="16" r="11"/>
+                  <path d="M5 16h22"/>
+                  <path d="M16 5c3.2 3.2 4.8 7 4.8 11S19.2 23.8 16 27"/>
+                  <path d="M16 5c-3.2 3.2-4.8 7-4.8 11s1.6 7.8 4.8 11"/>
+                </svg>
+              </div>
+              <span class="pillar-card__num" data-i18n="pillars.items.4.label">Teras 05</span>
+            </div>
+            <h3 class="pillar-card__title" data-i18n="pillars.items.4.title">Pembangunan Komuniti &amp; Impak Sosial</h3>
+            <p class="pillar-card__desc" data-i18n="pillars.items.4.desc">
+              Membawa limpahan ekonomi kepada masyarakat setempat melalui peluang pekerjaan, kerjasama perniagaan dan pembangunan ekonomi komuniti.
+            </p>
+            <p class="pillar-card__focus">
+              <span class="pillar-card__focus-label" data-i18n="pillars.focusLabel">Fokus:</span>
+              <span data-i18n="pillars.items.4.focus">Peluang pekerjaan, usahawan tempatan, ekonomi desa dan tanggungjawab sosial.</span>
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Organic Wave Divider: Strategic Pillars → Our Direction -->
+    <div class="wave-divider" style="background-color: #083428;" aria-hidden="true">
+      <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+        <path d="M0,34 C380,-6 1020,76 1440,26 L1440,70 L0,70 Z" fill="#fffdf8"/>
+      </svg>
+    </div>
+
+    <!-- ===================================================================
+         6. Hala Tuju KYG — Wide Rounded Pillar ↔ Goal Pathway Cards
+         =================================================================== -->
+    <section class="section section--canvas" id="hala-tuju" aria-labelledby="direction-title">
+      <div class="container">
+        <div class="direction-header reveal">
+          <p class="pill-badge pill-badge--emerald" data-i18n="direction.eyebrow">Hala Tuju KYG</p>
+          <h2 class="section-title" id="direction-title" data-i18n="direction.title">Hubungan Antara Teras dengan Hala Tuju KYG</h2>
+        </div>
+
+        <div class="direction-list">
+          <div class="direction-row direction-row--1 reveal">
+            <div class="direction-row__pillar">
+              <span class="direction-row__num">1</span>
+              <span class="direction-row__name" data-i18n="direction.rows.0.pillar">Keluarga</span>
+            </div>
+            <div class="direction-row__connector" aria-hidden="true"></div>
+            <p class="direction-row__goal" data-i18n="direction.rows.0.goal">Keluarga bersatu dan sejahtera</p>
+          </div>
+
+          <div class="direction-row direction-row--2 reveal">
+            <div class="direction-row__pillar">
+              <span class="direction-row__num">2</span>
+              <span class="direction-row__name" data-i18n="direction.rows.1.pillar">Ekonomi</span>
+            </div>
+            <div class="direction-row__connector" aria-hidden="true"></div>
+            <p class="direction-row__goal" data-i18n="direction.rows.1.goal">Perniagaan berkembang dan menjana pendapatan</p>
+          </div>
+
+          <div class="direction-row direction-row--3 reveal">
+            <div class="direction-row__pillar">
+              <span class="direction-row__num">3</span>
+              <span class="direction-row__name" data-i18n="direction.rows.2.pillar">Aset</span>
+            </div>
+            <div class="direction-row__connector" aria-hidden="true"></div>
+            <p class="direction-row__goal" data-i18n="direction.rows.2.goal">Kekayaan keluarga bertambah</p>
+          </div>
+
+          <div class="direction-row direction-row--4 reveal">
+            <div class="direction-row__pillar">
+              <span class="direction-row__num">4</span>
+              <span class="direction-row__name" data-i18n="direction.rows.3.pillar">Generasi</span>
+            </div>
+            <div class="direction-row__connector" aria-hidden="true"></div>
+            <p class="direction-row__goal" data-i18n="direction.rows.3.goal">Pelapis berilmu dan berwibawa</p>
+          </div>
+
+          <div class="direction-row direction-row--5 reveal">
+            <div class="direction-row__pillar">
+              <span class="direction-row__num">5</span>
+              <span class="direction-row__name" data-i18n="direction.rows.4.pillar">Komuniti</span>
+            </div>
+            <div class="direction-row__connector" aria-hidden="true"></div>
+            <p class="direction-row__goal" data-i18n="direction.rows.4.goal">Masyarakat turut menikmati kemakmuran</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         7. Closing Statement
+         =================================================================== -->
+    <section class="closing" id="legasi" aria-label="Kenyataan penutup">
+      <svg class="closing__watermark" viewBox="0 0 400 400" fill="none" aria-hidden="true">
+        <path
+          d="M200 20 L356 110 L356 250 M334 312 L200 380 L44 290 L44 110 Z"
+          stroke="currentColor"
+          stroke-width="3"
+        />
+      </svg>
+
+      <div class="container">
+        <div class="closing__inner reveal">
+          <span class="closing__pill" aria-hidden="true"></span>
+          <blockquote class="closing__quote" data-i18n="closing.quote">
+            “KYG bukan sekadar tentang apa yang kita miliki hari ini, tetapi apa yang kita tinggalkan untuk generasi esok.”
+          </blockquote>
+          <span class="closing__pill" aria-hidden="true"></span>
+          <p class="closing__attr" data-i18n="closing.attr">Koperasi Keluarga Generasi Kak Yah Berhad</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         8. Hubungi Kami — Simple, Warm & Welcoming Split Card
+         =================================================================== -->
+    <section class="section section--cream" id="hubungi-kami" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card reveal">
+          <div class="contact-card__brand">
+            <div class="contact-logo-badge">
+              <img
+                src="Primary Logo.jpeg"
+                alt="Logo Rasmi Koperasi Keluarga Generasi Kak Yah Berhad (KYG)"
+                data-i18n-alt="logoAlt"
+                width="108"
+                height="108"
+                loading="lazy"
+              >
+            </div>
+            <p class="contact-card__org-name" data-i18n="hero.name">Koperasi Keluarga Generasi Kak Yah Berhad</p>
+            <p class="contact-card__org-tag" data-i18n="hero.tagline">Bersama Membina Legasi</p>
+          </div>
+
+          <div class="contact-card__body">
+            <p class="pill-badge pill-badge--emerald" data-i18n="contact.eyebrow">Hubungi Kami</p>
+            <h2 class="section-title" id="contact-title" data-i18n="contact.title">Mengalu-alukan Kerjasama &amp; Pertanyaan</h2>
+            <p class="contact-card__desc" data-i18n="contact.desc">
+              Kami berbesar hati menyambut kehadiran ahli keluarga, pegawai Suruhanjaya Koperasi Malaysia serta rakan kerjasama yang ingin mengenali KYG dengan lebih dekat dan bersama membina masa depan yang mampan.
+            </p>
+            <div class="contact-card__actions">
+              <a href="#tentang-kami" class="btn btn--primary" data-i18n="contact.ctaAbout">Kembali ke Tentang Kami</a>
+              <a href="#teras-strategik" class="btn btn--secondary" data-i18n="contact.ctaPillars">Lihat Teras Strategik</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       Footer
+       ===================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <div class="footer-logo-badge">
+            <img
+              src="Primary Logo.jpeg"
+              alt="Logo Rasmi Koperasi Keluarga Generasi Kak Yah Berhad (KYG)"
+              data-i18n-alt="logoAlt"
+              width="64"
+              height="64"
+              loading="lazy"
+            >
+          </div>
+          <div>
+            <p class="footer-brand__name" data-i18n="hero.name">Koperasi Keluarga Generasi Kak Yah Berhad</p>
+            <p class="footer-brand__tagline" data-i18n="hero.tagline">Bersama Membina Legasi</p>
+          </div>
+        </div>
+
+        <nav class="footer-nav" aria-label="Pautan kaki laman" data-i18n-aria="footer.ariaLabel">
+          <a href="#tentang-kami" data-i18n="nav.about">Tentang Kami</a>
+          <a href="#visi-misi" data-i18n="nav.visionMission">Visi &amp; Misi</a>
+          <a href="#falsafah-logo" data-i18n="nav.logo">Falsafah Logo</a>
+          <a href="#teras-strategik" data-i18n="nav.pillars">Teras Strategik</a>
+          <a href="#hubungi-kami" data-i18n="nav.contact">Hubungi Kami</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <p data-i18n="footer.copyright">&copy; 2026 Koperasi Keluarga Generasi Kak Yah Berhad (KYG). Hak cipta terpelihara.</p>
+        <div class="lang-switch lang-switch--dark" role="group" aria-label="Pilihan bahasa" data-i18n-aria="lang.ariaLabel">
+          <button type="button" class="lang-btn is-active" data-lang="ms" aria-pressed="true">BM</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/translations.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
